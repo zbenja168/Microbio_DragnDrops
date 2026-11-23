@@ -54,13 +54,23 @@ ENDO_IDENTITY_RGB = (16, 185, 129)
 ICONS = ["🩸", "🧬", "⚗️", "🔬", "🧪", "💊", "🩺", "⚡"]
 
 
+# 2026-11-23: M1 cohort order. The revised W1-2 bricks (53-72) come first in class
+# order, then the W3-4 drug bricks, then the old antibacterial-mechanism bricks (now
+# taught in Pharm; they land in "More topics"). An old spectrum/stewardship brick is
+# dropped once its revised replacement exists. Week/session headers are added
+# afterwards by _dnd_week_headers.py, so this generator emits no week wrappers.
+LOAD_ORDER = list(range(53, 73)) + [34, 38, 42, 46, 50] + [4, 7, 8, 9, 10, 15, 20, 21, 25] + [14, 19, 24, 29, 30]
+SUPERSEDED = {14: 62, 19: 70, 24: 71, 29: 72, 30: 63}
+
+
 def load_bricks():
-    """Import all brick_NN.py files in number order, then the cross-brick synthesis at the end."""
+    """Import brick_NN.py files in LOAD_ORDER, then the cross-brick synthesis at the end."""
     bricks = []
-    for i in range(1, 53):
+    for i in LOAD_ORDER:
         path = os.path.join(DATA_DIR, f"brick_{i:02d}.py")
         if not os.path.exists(path):
-            print(f"  WARNING: missing {path}")
+            continue
+        if i in SUPERSEDED and os.path.exists(os.path.join(DATA_DIR, f"brick_{SUPERSEDED[i]:02d}.py")):
             continue
         spec = importlib.util.spec_from_file_location(f"brick_{i:02d}", path)
         mod = importlib.util.module_from_spec(spec)
@@ -658,7 +668,7 @@ def main():
     sections_html = ""
     open_week = None
     for sec in sections:
-        week = week_of(sec["brick_num"])
+        week = None  # week wrappers come from _dnd_week_headers.py
         if week != open_week:
             if open_week is not None:
                 sections_html += "</div>\n"
@@ -742,7 +752,7 @@ def main():
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MicroPharm &ndash; Drag &amp; Drop Games</title>
+<title>Microbiology &ndash; Drag &amp; Drop Games</title>
 <style>
   :root{{--bg:#0a0805;--surface:#14110b;--surface2:#1d1812;--text:#f1f5f9;--muted:#94a3b8;--border:rgba(255,255,255,0.07);}}
   *{{box-sizing:border-box;margin:0;padding:0;}}
@@ -788,8 +798,8 @@ def main():
 <body>
 
 <header>
-  <h1>MicroPharm</h1>
-  <p>Drag &amp; Drop Study Games &nbsp;&middot;&nbsp; Antimicrobial Pharmacology</p>
+  <h1>Microbiology</h1>
+  <p>Drag &amp; Drop Study Games &nbsp;&middot;&nbsp; Bacteria &amp; Antimicrobials</p>
   <div class="pills">
     <span class="pill"><b>{total_games}</b> games</span>
     <span class="pill"><b>{total_bricks}</b> source bricks</span>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MicroPharm &ndash; Drag &amp; Drop Games</title>
+<title>Microbiology &ndash; Drag &amp; Drop Games</title>
 <style>
   :root{--bg:#0a0805;--surface:#14110b;--surface2:#1d1812;--text:#f1f5f9;--muted:#94a3b8;--border:rgba(255,255,255,0.07);}
   *{box-sizing:border-box;margin:0;padding:0;}
@@ -43,10 +43,6 @@
   a.card:hover{border-color:var(--c,#10b981);background:var(--surface2);transform:translateY(-2px);box-shadow:0 6px 24px rgba(0,0,0,.5);}
   .num{flex-shrink:0;background:var(--c,#10b981);color:#fff;border-radius:5px;padding:2px 5px;font-size:.6rem;font-weight:800;margin-top:1px;opacity:.9;letter-spacing:.3px;}
   .ctitle{font-size:.75rem;line-height:1.45;color:var(--text);}
-  .week{margin-bottom:44px;}
-  .week-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 18px;padding:14px 18px;border-radius:12px;background:linear-gradient(135deg,rgba(16,185,129,.16),rgba(16,185,129,.04));border:1px solid rgba(16,185,129,.28);}
-  .week-label{font-size:1.15rem;font-weight:800;letter-spacing:-.01em;color:#10b981;}
-  .week-count{margin-left:auto;font-size:.7rem;color:var(--muted);white-space:nowrap;}
   .sess-head{margin:6px 0 12px;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
 </style>
 <script defer src="https://activetransport.app/static/tool-track.js"></script>
@@ -54,12 +50,12 @@
 <body>
 
 <header>
-  <h1>MicroPharm</h1>
-  <p>Drag &amp; Drop Study Games &nbsp;&middot;&nbsp; Antimicrobial Pharmacology</p>
+  <h1>Microbiology</h1>
+  <p>Drag &amp; Drop Study Games &nbsp;&middot;&nbsp; Bacteria &amp; Antimicrobials</p>
   <div class="pills">
-    <span class="pill"><b>71</b> games</span>
-    <span class="pill"><b>19</b> source bricks</span>
-    <span class="pill"><b>19</b> sections</span>
+    <span class="pill"><b>126</b> games</span>
+    <span class="pill"><b>32</b> source bricks</span>
+    <span class="pill"><b>32</b> sections</span>
   </div>
   <div class="search-wrap">
     <input type="text" id="search" placeholder="Search by topic or number&hellip;" autocomplete="off">
@@ -70,291 +66,146 @@
 <main>
 <div class="no-results" id="noResults">No games match your search.</div>
 
-<div class="week" data-week>
-  <div class="week-head">
-    <span class="week-label">Week 1</span>
-    <span class="week-count">5 lectures &middot; 19 games</span>
-  </div>
-
 <div class="sess-head" data-sess>Session 1</div>
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">🩸</span>
-    <span class="section-title">Principles of Antibacterial Drugs</span>
+    <span class="section-title">Bacterial Structure, Growth, and Staining</span>
     <span class="section-badge">4 games</span>
   </div>
   <div class="cards">
-    <a class="card" href="micro_01_mic_mbc_concepts.html" style="--c:#f59e0b"><span class="num">01</span><span class="ctitle">MIC, MBC, and Killing Power</span></a>
-    <a class="card" href="micro_02_pkpd_ratios.html" style="--c:#f59e0b"><span class="num">02</span><span class="ctitle">Three Ways to Beat the MIC</span></a>
-    <a class="card" href="micro_03_class_activity_pkpd.html" style="--c:#f59e0b"><span class="num">03</span><span class="ctitle">Class, Activity, and Parameter</span></a>
-    <a class="card" href="micro_04_empiric_to_definitive.html" style="--c:#f59e0b"><span class="num">04</span><span class="ctitle">From Best Guess to Best Choice</span></a>
+    <a class="card" href="micro_01_bacterial_structures.html" style="--c:#f59e0b"><span class="num">01</span><span class="ctitle">Bacterial Structures and Their Jobs</span></a>
+    <a class="card" href="micro_02_staining_results.html" style="--c:#f59e0b"><span class="num">02</span><span class="ctitle">Reading the Stain</span></a>
+    <a class="card" href="micro_03_growth_curve_phases.html" style="--c:#f59e0b"><span class="num">03</span><span class="ctitle">Phases of the Bacterial Growth Curve</span></a>
+    <a class="card" href="micro_04_oxygen_and_nutrition.html" style="--c:#f59e0b"><span class="num">04</span><span class="ctitle">Oxygen and Nutrient Requirements</span></a>
   </div>
 </section>
 
-<div class="sess-head" data-sess>Session 2</div>
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">🧬</span>
-    <span class="section-title">Cephalosporins</span>
+    <span class="section-title">Bacterial Reproduction and Genetics</span>
     <span class="section-badge">4 games</span>
   </div>
   <div class="cards">
-    <a class="card" href="micro_05_ceph_generations.html" style="--c:#10b981"><span class="num">05</span><span class="ctitle">Place the Cephalosporin</span></a>
-    <a class="card" href="micro_06_cell_wall_machinery.html" style="--c:#10b981"><span class="num">06</span><span class="ctitle">Cell-Wall Machinery</span></a>
-    <a class="card" href="micro_07_ceph_adverse_effects.html" style="--c:#10b981"><span class="num">07</span><span class="ctitle">Cephalosporin Hazards</span></a>
-    <a class="card" href="micro_08_generation_spectrum_trends.html" style="--c:#10b981"><span class="num">08</span><span class="ctitle">Five Generations, One Arrow</span></a>
+    <a class="card" href="micro_05_hgt_mechanisms.html" style="--c:#10b981"><span class="num">05</span><span class="ctitle">Horizontal Gene Transfer Mechanisms</span></a>
+    <a class="card" href="micro_06_mobile_genetic_elements.html" style="--c:#10b981"><span class="num">06</span><span class="ctitle">Plasmids, Transposons and Phages</span></a>
+    <a class="card" href="micro_07_replication_and_growth.html" style="--c:#10b981"><span class="num">07</span><span class="ctitle">Bacterial Replication and Growth</span></a>
+    <a class="card" href="micro_08_ribosome_subunits.html" style="--c:#10b981"><span class="num">08</span><span class="ctitle">Bacterial vs Human Ribosomes</span></a>
   </div>
 </section>
 
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">⚗️</span>
-    <span class="section-title">Carbapenems</span>
+    <span class="section-title">Normal Flora: Role in Health and Disease</span>
     <span class="section-badge">4 games</span>
   </div>
   <div class="cards">
-    <a class="card" href="micro_09_beta_lactam_mechanism.html" style="--c:#8b5cf6"><span class="num">09</span><span class="ctitle">How Carbapenems Kill Bacteria</span></a>
-    <a class="card" href="micro_10_spectrum_and_niche.html" style="--c:#8b5cf6"><span class="num">10</span><span class="ctitle">Spectrum and Clinical Niche</span></a>
-    <a class="card" href="micro_11_imipenem_cilastatin_story.html" style="--c:#8b5cf6"><span class="num">11</span><span class="ctitle">The Imipenem-Cilastatin Story</span></a>
-    <a class="card" href="micro_12_adverse_effects_interactions.html" style="--c:#8b5cf6"><span class="num">12</span><span class="ctitle">Adverse Effects and Interactions</span></a>
+    <a class="card" href="micro_09_flora_by_site.html" style="--c:#8b5cf6"><span class="num">09</span><span class="ctitle">Normal Flora by Body Site</span></a>
+    <a class="card" href="micro_10_opportunistic_flora_disease.html" style="--c:#8b5cf6"><span class="num">10</span><span class="ctitle">When Normal Flora Cause Disease</span></a>
+    <a class="card" href="micro_11_flora_benefits.html" style="--c:#8b5cf6"><span class="num">11</span><span class="ctitle">How Normal Flora Protect Us</span></a>
+    <a class="card" href="micro_12_early_life_flora.html" style="--c:#8b5cf6"><span class="num">12</span><span class="ctitle">Flora and Protection in Early Life</span></a>
   </div>
 </section>
 
+<div class="sess-head" data-sess>Session 2</div>
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">🔬</span>
-    <span class="section-title">Vancomycin and Bacitracin</span>
-    <span class="section-badge">3 games</span>
+    <span class="section-title">Gram-Positive and Negative Algorithms</span>
+    <span class="section-badge">4 games</span>
   </div>
   <div class="cards">
-    <a class="card" href="micro_13_wall_assembly.html" style="--c:#06b6d4"><span class="num">13</span><span class="ctitle">Building the Bacterial Wall</span></a>
-    <a class="card" href="micro_14_pick_the_drug.html" style="--c:#06b6d4"><span class="num">14</span><span class="ctitle">Pick the Right Drug</span></a>
-    <a class="card" href="micro_15_vanc_toxicity_tracker.html" style="--c:#06b6d4"><span class="num">15</span><span class="ctitle">Vancomycin Toxicity Tracker</span></a>
+    <a class="card" href="micro_13_lab_agars.html" style="--c:#06b6d4"><span class="num">13</span><span class="ctitle">Selective vs Differential Agars</span></a>
+    <a class="card" href="micro_14_gram_positive_tests.html" style="--c:#06b6d4"><span class="num">14</span><span class="ctitle">Gram-Positive Splitting Tests</span></a>
+    <a class="card" href="micro_15_streptococcal_branches.html" style="--c:#06b6d4"><span class="num">15</span><span class="ctitle">Walking the Streptococcal Branches</span></a>
+    <a class="card" href="micro_16_gram_positive_rods_filaments.html" style="--c:#06b6d4"><span class="num">16</span><span class="ctitle">Gram-Positive Rods and Branching Filaments</span></a>
   </div>
 </section>
 
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">🧪</span>
-    <span class="section-title">Penicillins</span>
+    <span class="section-title">Staphylococci</span>
     <span class="section-badge">4 games</span>
   </div>
   <div class="cards">
-    <a class="card" href="micro_16_penicillin_classes.html" style="--c:#ec4899"><span class="num">16</span><span class="ctitle">Penicillin Subgroups</span></a>
-    <a class="card" href="micro_17_drug_pk_profiles.html" style="--c:#ec4899"><span class="num">17</span><span class="ctitle">Drug-by-Drug Pharmacokinetics</span></a>
-    <a class="card" href="micro_18_adverse_reactions.html" style="--c:#ec4899"><span class="num">18</span><span class="ctitle">Adverse Reactions to Penicillins</span></a>
-    <a class="card" href="micro_19_mechanism_and_resistance.html" style="--c:#ec4899"><span class="num">19</span><span class="ctitle">Kill Mechanisms vs Resistance Moves</span></a>
+    <a class="card" href="micro_17_staph_lab_tests.html" style="--c:#ec4899"><span class="num">17</span><span class="ctitle">Staph Bench Tests: What Each One Tells You</span></a>
+    <a class="card" href="micro_18_staph_infection_settings.html" style="--c:#ec4899"><span class="num">18</span><span class="ctitle">Staph Infections: Which Species, Which Setting?</span></a>
+    <a class="card" href="micro_19_aureus_toxins.html" style="--c:#ec4899"><span class="num">19</span><span class="ctitle">S. aureus Toxins and the Diseases They Cause</span></a>
+    <a class="card" href="micro_20_aureus_defenses_resistance.html" style="--c:#ec4899"><span class="num">20</span><span class="ctitle">Immune Evasion and Drug Resistance in S. aureus</span></a>
   </div>
 </section>
 
-</div>
-
-<div class="week" data-week>
-  <div class="week-head">
-    <span class="week-label">Week 2</span>
-    <span class="week-count">9 lectures &middot; 33 games</span>
-  </div>
-
-<div class="sess-head" data-sess>Session 1</div>
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">💊</span>
-    <span class="section-title">Spectrum of Activity and Indications 1 — Beta-Lactams and Vancomycin</span>
+    <span class="section-title">Streptococci and Enterococci</span>
     <span class="section-badge">4 games</span>
   </div>
   <div class="cards">
-    <a class="card" href="micro_20_penicillin_spectrum.html" style="--c:#84cc16"><span class="num">20</span><span class="ctitle">Penicillin Family: Who Covers What</span></a>
-    <a class="card" href="micro_21_cephalosporin_generations.html" style="--c:#84cc16"><span class="num">21</span><span class="ctitle">Cephalosporins by Generation</span></a>
-    <a class="card" href="micro_22_first_line_picks.html" style="--c:#84cc16"><span class="num">22</span><span class="ctitle">Pick the First-Line Agent</span></a>
-    <a class="card" href="micro_23_tough_bugs_coverage.html" style="--c:#84cc16"><span class="num">23</span><span class="ctitle">Tough Bugs and Coverage Gaps</span></a>
+    <a class="card" href="micro_21_strep_entero_lab_id.html" style="--c:#84cc16"><span class="num">21</span><span class="ctitle">Streptococci and Enterococci: Lab ID and Disease</span></a>
+    <a class="card" href="micro_22_gas_virulence_factors.html" style="--c:#84cc16"><span class="num">22</span><span class="ctitle">S. pyogenes Virulence Factors</span></a>
+    <a class="card" href="micro_23_gas_tissue_and_toxin_disease.html" style="--c:#84cc16"><span class="num">23</span><span class="ctitle">Group A Strep: Tissue and Toxin Diseases</span></a>
+    <a class="card" href="micro_24_pneumococcus_factors_vaccines.html" style="--c:#84cc16"><span class="num">24</span><span class="ctitle">Pneumococcus: Virulence and Vaccines</span></a>
   </div>
 </section>
 
+<div class="sess-head" data-sess>Session 1</div>
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">🩺</span>
-    <span class="section-title">DNA Gyrase and Folic Acid Inhibitors — 2 of 2: Fluoroquinolones</span>
+    <span class="section-title">Neisseria meningitidis and Haemophilus influenzae</span>
     <span class="section-badge">4 games</span>
   </div>
   <div class="cards">
-    <a class="card" href="micro_24_fq_drug_lineup.html" style="--c:#f97316"><span class="num">24</span><span class="ctitle">The Fluoroquinolone Lineup</span></a>
-    <a class="card" href="micro_25_gyrase_topo_mechanism.html" style="--c:#f97316"><span class="num">25</span><span class="ctitle">Gyrase, Topo IV, and the FQ Kill Switch</span></a>
-    <a class="card" href="micro_26_fq_adverse_effects.html" style="--c:#f97316"><span class="num">26</span><span class="ctitle">FQ Adverse Effects by System</span></a>
-    <a class="card" href="micro_27_fq_resistance_interactions.html" style="--c:#f97316"><span class="num">27</span><span class="ctitle">Resistance and Drug Interactions</span></a>
+    <a class="card" href="micro_25_organism_profiles.html" style="--c:#f97316"><span class="num">25</span><span class="ctitle">Meningitis Bugs: Organism Profiles</span></a>
+    <a class="card" href="micro_26_virulence_factors.html" style="--c:#f97316"><span class="num">26</span><span class="ctitle">Virulence Factors of Neisseria and Haemophilus</span></a>
+    <a class="card" href="micro_27_clinical_syndromes.html" style="--c:#f97316"><span class="num">27</span><span class="ctitle">Clinical Syndromes and Key Findings</span></a>
+    <a class="card" href="micro_28_vaccines_and_risk.html" style="--c:#f97316"><span class="num">28</span><span class="ctitle">Vaccines and Prevention</span></a>
   </div>
 </section>
 
-<div class="sess-head" data-sess>Session 2</div>
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">⚡</span>
-    <span class="section-title">Spectrum of Activity and Indications 2 — Beta-Lactams and 30S Inhibitors</span>
-    <span class="section-badge">3 games</span>
+    <span class="section-title">Listeria monocytogenes</span>
+    <span class="section-badge">4 games</span>
   </div>
   <div class="cards">
-    <a class="card" href="micro_28_beta_lactam_gram_negative.html" style="--c:#3b82f6"><span class="num">28</span><span class="ctitle">Beta-Lactams Against the Gram-Negatives</span></a>
-    <a class="card" href="micro_29_spectrum_niches.html" style="--c:#3b82f6"><span class="num">29</span><span class="ctitle">Spectrum Niches: 30S Inhibitors and Friends</span></a>
-    <a class="card" href="micro_30_drug_to_indication.html" style="--c:#3b82f6"><span class="num">30</span><span class="ctitle">Right Drug, Right Infection</span></a>
+    <a class="card" href="micro_29_listeria_virulence.html" style="--c:#3b82f6"><span class="num">29</span><span class="ctitle">Listeria Virulence Factors</span></a>
+    <a class="card" href="micro_30_listeria_lab_id.html" style="--c:#3b82f6"><span class="num">30</span><span class="ctitle">Identifying Listeria in the Lab</span></a>
+    <a class="card" href="micro_31_listeria_host_groups.html" style="--c:#3b82f6"><span class="num">31</span><span class="ctitle">Who Gets Which Disease</span></a>
+    <a class="card" href="micro_32_listeria_exposure_treatment.html" style="--c:#3b82f6"><span class="num">32</span><span class="ctitle">Exposure, Spread, and Management</span></a>
   </div>
 </section>
 
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">🩸</span>
-    <span class="section-title">Protein Synthesis Inhibitors — 1 of 2: Mechanisms of Action</span>
+    <span class="section-title">Spectrum of Activity and Indications 1- β-lactams and Vancomycin</span>
     <span class="section-badge">4 games</span>
   </div>
   <div class="cards">
-    <a class="card" href="micro_31_ribosome_targets.html" style="--c:#f59e0b"><span class="num">31</span><span class="ctitle">Who Binds What on the Ribosome</span></a>
-    <a class="card" href="micro_32_drug_to_class.html" style="--c:#f59e0b"><span class="num">32</span><span class="ctitle">Name That PSI Class</span></a>
-    <a class="card" href="micro_33_resistance_mechanisms.html" style="--c:#f59e0b"><span class="num">33</span><span class="ctitle">How Bacteria Fight Back</span></a>
-    <a class="card" href="micro_34_psi_pharmacokinetics.html" style="--c:#f59e0b"><span class="num">34</span><span class="ctitle">PSI Pharmacokinetics</span></a>
+    <a class="card" href="micro_33_penicillin_subclasses.html" style="--c:#f59e0b"><span class="num">33</span><span class="ctitle">Penicillin Subclasses and Their Reach</span></a>
+    <a class="card" href="micro_34_cephalosporin_generation_ladder.html" style="--c:#f59e0b"><span class="num">34</span><span class="ctitle">Cephalosporin Generation Ladder</span></a>
+    <a class="card" href="micro_35_vanc_routes_and_topicals.html" style="--c:#f59e0b"><span class="num">35</span><span class="ctitle">Vancomycin Routes, Fidaxomicin, and Bacitracin</span></a>
+    <a class="card" href="micro_36_infection_first_line_match.html" style="--c:#f59e0b"><span class="num">36</span><span class="ctitle">Infection to First-Line Agent</span></a>
   </div>
 </section>
 
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">🧬</span>
-    <span class="section-title">Protein Synthesis Inhibitors — 2 of 2: Adverse Drug Reactions</span>
-    <span class="section-badge">4 games</span>
-  </div>
-  <div class="cards">
-    <a class="card" href="micro_35_signature_toxicities.html" style="--c:#10b981"><span class="num">35</span><span class="ctitle">Signature Toxicities</span></a>
-    <a class="card" href="micro_36_drug_interactions.html" style="--c:#10b981"><span class="num">36</span><span class="ctitle">Dangerous Combinations</span></a>
-    <a class="card" href="micro_37_contraindications_populations.html" style="--c:#10b981"><span class="num">37</span><span class="ctitle">Who Should Not Get This Drug?</span></a>
-    <a class="card" href="micro_38_aminoglycoside_toxicity_profile.html" style="--c:#10b981"><span class="num">38</span><span class="ctitle">Anatomy of Aminoglycoside Toxicity</span></a>
-  </div>
-</section>
-
-<div class="sess-head" data-sess>Session 3</div>
-<section class="section" data-section>
-  <div class="section-head">
-    <span class="section-icon">⚗️</span>
-    <span class="section-title">Spectrum of Activity and Indications 3 — Fluoroquinolones and Sulfonamides</span>
-    <span class="section-badge">3 games</span>
-  </div>
-  <div class="cards">
-    <a class="card" href="micro_39_fq_smx_spectrum_profiles.html" style="--c:#8b5cf6"><span class="num">39</span><span class="ctitle">Fluoroquinolone and Sulfonamide Spectrum Profiles</span></a>
-    <a class="card" href="micro_40_regimen_coverage_summary.html" style="--c:#8b5cf6"><span class="num">40</span><span class="ctitle">Antibiotic Regimens and Their Coverage</span></a>
-    <a class="card" href="micro_41_cystitis_case_and_cautions.html" style="--c:#8b5cf6"><span class="num">41</span><span class="ctitle">Treating Acute Cystitis — Choices and Cautions</span></a>
-  </div>
-</section>
-
-<section class="section" data-section>
-  <div class="section-head">
-    <span class="section-icon">🔬</span>
-    <span class="section-title">DNA Gyrase Inhibitors and Folic Acid Synthesis Inhibitors — 1 of 2: Sulfonamides</span>
-    <span class="section-badge">4 games</span>
-  </div>
-  <div class="cards">
-    <a class="card" href="micro_42_drug_profiles.html" style="--c:#06b6d4"><span class="num">42</span><span class="ctitle">Sulfa Drugs and Their Folate-Blocking Partners</span></a>
-    <a class="card" href="micro_43_folate_pathway.html" style="--c:#06b6d4"><span class="num">43</span><span class="ctitle">The Bacterial Folate Pathway, Step by Step</span></a>
-    <a class="card" href="micro_44_adverse_reactions.html" style="--c:#06b6d4"><span class="num">44</span><span class="ctitle">Sulfonamide Adverse Reactions</span></a>
-    <a class="card" href="micro_45_therapy_and_resistance.html" style="--c:#06b6d4"><span class="num">45</span><span class="ctitle">Single Drugs, Combos, and Bacterial Defenses</span></a>
-  </div>
-</section>
-
-<div class="sess-head" data-sess>Session 4</div>
-<section class="section" data-section>
-  <div class="section-head">
-    <span class="section-icon">🧪</span>
-    <span class="section-title">Spectrum of Activity and Indications 4 — 50S Inhibitors</span>
-    <span class="section-badge">3 games</span>
-  </div>
-  <div class="cards">
-    <a class="card" href="micro_46_fifty_s_spectra.html" style="--c:#ec4899"><span class="num">46</span><span class="ctitle">50S Inhibitor Spectra</span></a>
-    <a class="card" href="micro_47_fastidious_pathogen_treatment.html" style="--c:#ec4899"><span class="num">47</span><span class="ctitle">Treating Tick-Borne and Fastidious Infections</span></a>
-    <a class="card" href="micro_48_outpatient_cap_agents.html" style="--c:#ec4899"><span class="num">48</span><span class="ctitle">Choosing Agents for Outpatient CAP</span></a>
-  </div>
-</section>
-
-<section class="section" data-section>
-  <div class="section-head">
-    <span class="section-icon">💊</span>
     <span class="section-title">Antibiotic Stewardship</span>
     <span class="section-badge">4 games</span>
   </div>
   <div class="cards">
-    <a class="card" href="micro_49_resistance_mechanisms.html" style="--c:#84cc16"><span class="num">49</span><span class="ctitle">How Bacteria Become Resistant</span></a>
-    <a class="card" href="micro_50_enzymes_and_resistant_threats.html" style="--c:#84cc16"><span class="num">50</span><span class="ctitle">Resistance Enzymes and MDR Organisms</span></a>
-    <a class="card" href="micro_51_asp_interventions.html" style="--c:#84cc16"><span class="num">51</span><span class="ctitle">Antimicrobial Stewardship Program Interventions</span></a>
-    <a class="card" href="micro_52_therapy_strategy.html" style="--c:#84cc16"><span class="num">52</span><span class="ctitle">Choosing the Therapy Strategy</span></a>
-  </div>
-</section>
-
-</div>
-
-<div class="week" data-week>
-  <div class="week-head">
-    <span class="week-label">Week 3</span>
-    <span class="week-count">3 lectures &middot; 12 games</span>
-  </div>
-
-<div class="sess-head" data-sess>Session 1</div>
-<section class="section" data-section>
-  <div class="section-head">
-    <span class="section-icon">🩺</span>
-    <span class="section-title">Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections</span>
-    <span class="section-badge">4 games</span>
-  </div>
-  <div class="cards">
-    <a class="card" href="micro_53_mechanisms_and_targets.html" style="--c:#f97316"><span class="num">53</span><span class="ctitle">How Antiherpetic Drugs Work</span></a>
-    <a class="card" href="micro_54_prodrugs_and_routes.html" style="--c:#f97316"><span class="num">54</span><span class="ctitle">Prodrugs, Routes, and Roles</span></a>
-    <a class="card" href="micro_55_virus_to_treatment.html" style="--c:#f97316"><span class="num">55</span><span class="ctitle">Pick the Right Plan for the Virus</span></a>
-    <a class="card" href="micro_56_toxicities_and_interactions.html" style="--c:#f97316"><span class="num">56</span><span class="ctitle">Toxicities and Interactions</span></a>
-  </div>
-</section>
-
-<div class="sess-head" data-sess>Session 2</div>
-<section class="section" data-section>
-  <div class="section-head">
-    <span class="section-icon">⚡</span>
-    <span class="section-title">Antiretrovirals — Drugs to Treat and Prevent HIV Infection</span>
-    <span class="section-badge">4 games</span>
-  </div>
-  <div class="cards">
-    <a class="card" href="micro_57_class_mechanisms.html" style="--c:#3b82f6"><span class="num">57</span><span class="ctitle">Antiretroviral Classes: Mechanisms</span></a>
-    <a class="card" href="micro_58_named_drugs.html" style="--c:#3b82f6"><span class="num">58</span><span class="ctitle">Name That Antiretroviral</span></a>
-    <a class="card" href="micro_59_adverse_effects.html" style="--c:#3b82f6"><span class="num">59</span><span class="ctitle">Antiretroviral Toxicities</span></a>
-    <a class="card" href="micro_60_prophylaxis_strategies.html" style="--c:#3b82f6"><span class="num">60</span><span class="ctitle">Preventing HIV and Its Complications</span></a>
-  </div>
-</section>
-
-<div class="sess-head" data-sess>Session 3</div>
-<section class="section" data-section>
-  <div class="section-head">
-    <span class="section-icon">🩸</span>
-    <span class="section-title">Antivirals 2 of 2 — Drugs to Treat Influenza and RSV Infection</span>
-    <span class="section-badge">4 games</span>
-  </div>
-  <div class="cards">
-    <a class="card" href="micro_61_know_your_antiviral.html" style="--c:#f59e0b"><span class="num">61</span><span class="ctitle">Know Your Antiviral</span></a>
-    <a class="card" href="micro_62_toxicity_traceback.html" style="--c:#f59e0b"><span class="num">62</span><span class="ctitle">Toxicity Traceback</span></a>
-    <a class="card" href="micro_63_place_in_therapy.html" style="--c:#f59e0b"><span class="num">63</span><span class="ctitle">Who Gets What?</span></a>
-    <a class="card" href="micro_64_resistance_and_interactions.html" style="--c:#f59e0b"><span class="num">64</span><span class="ctitle">Resistance and Interactions</span></a>
-  </div>
-</section>
-
-</div>
-
-<div class="week" data-week>
-  <div class="week-head">
-    <span class="week-label">Week 4</span>
-    <span class="week-count">2 lectures &middot; 7 games</span>
-  </div>
-
-<div class="sess-head" data-sess>Session 1</div>
-<section class="section" data-section>
-  <div class="section-head">
-    <span class="section-icon">🧬</span>
-    <span class="section-title">Antifungals — Drugs to Treat Fungal Infections</span>
-    <span class="section-badge">4 games</span>
-  </div>
-  <div class="cards">
-    <a class="card" href="micro_65_target_and_mechanism.html" style="--c:#10b981"><span class="num">65</span><span class="ctitle">Antifungal Targets and Mechanisms</span></a>
-    <a class="card" href="micro_66_spectrum_bug_drug.html" style="--c:#10b981"><span class="num">66</span><span class="ctitle">Spectrum of Activity: Bug Meets Drug</span></a>
-    <a class="card" href="micro_67_adverse_reactions.html" style="--c:#10b981"><span class="num">67</span><span class="ctitle">Antifungal Adverse Drug Reactions</span></a>
-    <a class="card" href="micro_68_pk_and_interactions.html" style="--c:#10b981"><span class="num">68</span><span class="ctitle">Pharmacokinetics and Drug Interactions</span></a>
+    <a class="card" href="micro_37_resistance_mechanisms.html" style="--c:#10b981"><span class="num">37</span><span class="ctitle">How Bacteria Defeat Antibiotics</span></a>
+    <a class="card" href="micro_38_resistance_concepts.html" style="--c:#10b981"><span class="num">38</span><span class="ctitle">Resistance Vocabulary</span></a>
+    <a class="card" href="micro_39_collateral_damage.html" style="--c:#10b981"><span class="num">39</span><span class="ctitle">Collateral Damage of Antibiotic Use</span></a>
+    <a class="card" href="micro_40_therapy_decisions.html" style="--c:#10b981"><span class="num">40</span><span class="ctitle">Empiric to Definitive Therapy</span></a>
   </div>
 </section>
 
@@ -362,24 +213,322 @@
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">⚗️</span>
+    <span class="section-title">Enterobacteriaceae (Part 1 of 2)</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_41_ecoli_pathotypes.html" style="--c:#8b5cf6"><span class="num">41</span><span class="ctitle">E. coli Pathotypes</span></a>
+    <a class="card" href="micro_42_genus_lab_profiles.html" style="--c:#8b5cf6"><span class="num">42</span><span class="ctitle">Enterobacteriaceae Lab Profiles</span></a>
+    <a class="card" href="micro_43_lab_media_tests.html" style="--c:#8b5cf6"><span class="num">43</span><span class="ctitle">Media and Tests for Enteric Rods</span></a>
+    <a class="card" href="micro_44_infections_by_site.html" style="--c:#8b5cf6"><span class="num">44</span><span class="ctitle">E. coli Beyond the Gut</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🔬</span>
+    <span class="section-title">Salmonella, Shigella, and Campylobacter spp.</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_45_bloody_diarrhea_comparison.html" style="--c:#06b6d4"><span class="num">45</span><span class="ctitle">Bloody Diarrhea Bugs Side by Side</span></a>
+    <a class="card" href="micro_46_lab_id_tests.html" style="--c:#06b6d4"><span class="num">46</span><span class="ctitle">Lab Clues That Split the Trio</span></a>
+    <a class="card" href="micro_47_virulence_factors.html" style="--c:#06b6d4"><span class="num">47</span><span class="ctitle">Virulence Factors and What They Do</span></a>
+    <a class="card" href="micro_48_complications.html" style="--c:#06b6d4"><span class="num">48</span><span class="ctitle">Complications After Enteric Infection</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🧪</span>
+    <span class="section-title">Pseudomonas species and other closely related bacteria</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_49_pseudomonas_virulence.html" style="--c:#ec4899"><span class="num">49</span><span class="ctitle">Pseudomonas Virulence Factors</span></a>
+    <a class="card" href="micro_50_pseudomonas_local_infections.html" style="--c:#ec4899"><span class="num">50</span><span class="ctitle">Pseudomonas Skin, Ear and Eye Infections</span></a>
+    <a class="card" href="micro_51_pseudomonas_serious_infections.html" style="--c:#ec4899"><span class="num">51</span><span class="ctitle">Pseudomonas in the Vulnerable Host</span></a>
+    <a class="card" href="micro_52_gram_negative_lab_clues.html" style="--c:#ec4899"><span class="num">52</span><span class="ctitle">Lab Clues: Pseudomonas and Look-Alikes</span></a>
+  </div>
+</section>
+
+<div class="sess-head" data-sess>Session 3</div>
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">💊</span>
+    <span class="section-title">Atypical Bacteria</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_53_atypicals_summary.html" style="--c:#84cc16"><span class="num">53</span><span class="ctitle">The Four Atypicals at a Glance</span></a>
+    <a class="card" href="micro_54_atypical_syndromes.html" style="--c:#84cc16"><span class="num">54</span><span class="ctitle">Atypical Syndromes Compared</span></a>
+    <a class="card" href="micro_55_atypical_lab_tools.html" style="--c:#84cc16"><span class="num">55</span><span class="ctitle">Atypical Lab Toolkit</span></a>
+    <a class="card" href="micro_56_atypical_virulence.html" style="--c:#84cc16"><span class="num">56</span><span class="ctitle">Life Cycles and Virulence Tricks</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🩺</span>
+    <span class="section-title">Bacterial Tick-borne Diseases</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_57_tick_disease_matchup.html" style="--c:#f97316"><span class="num">57</span><span class="ctitle">Tick-Borne Disease Matchup</span></a>
+    <a class="card" href="micro_58_tick_vectors.html" style="--c:#f97316"><span class="num">58</span><span class="ctitle">Know Your Ticks</span></a>
+    <a class="card" href="micro_59_lyme_stages.html" style="--c:#f97316"><span class="num">59</span><span class="ctitle">Stages of Lyme Disease</span></a>
+    <a class="card" href="micro_60_tickborne_diagnostics.html" style="--c:#f97316"><span class="num">60</span><span class="ctitle">Diagnosing Tick-Borne Disease</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">⚡</span>
+    <span class="section-title">Spectrum of Activity and indications-2 β-lactams and 30s Inhibitors</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_61_beta_lactam_gram_negative.html" style="--c:#3b82f6"><span class="num">61</span><span class="ctitle">β-Lactams: Gram-Negative Reach</span></a>
+    <a class="card" href="micro_62_bug_drug_coverage.html" style="--c:#3b82f6"><span class="num">62</span><span class="ctitle">Covers It vs Misses It</span></a>
+    <a class="card" href="micro_63_aminoglycoside_pharmacology.html" style="--c:#3b82f6"><span class="num">63</span><span class="ctitle">Aminoglycoside Pharmacology</span></a>
+    <a class="card" href="micro_64_clinical_picks.html" style="--c:#3b82f6"><span class="num">64</span><span class="ctitle">Infection to Empiric Pick</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🩸</span>
+    <span class="section-title">Spectrum of Activity and Indications-3 Fluoroquinolones and Sulfonamides</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_65_fq_tmp_smx_spectrum.html" style="--c:#f59e0b"><span class="num">65</span><span class="ctitle">Fluoroquinolones vs TMP-SMX: Who Covers What</span></a>
+    <a class="card" href="micro_66_fq_warnings.html" style="--c:#f59e0b"><span class="num">66</span><span class="ctitle">Fluoroquinolone Warnings (and an Imposter)</span></a>
+    <a class="card" href="micro_67_sulfonamide_uses.html" style="--c:#f59e0b"><span class="num">67</span><span class="ctitle">Sulfonamides and Their Uses</span></a>
+    <a class="card" href="micro_68_coverage_table.html" style="--c:#f59e0b"><span class="num">68</span><span class="ctitle">Pathogen-Specific Coverage Table</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🧬</span>
+    <span class="section-title">Spectrum of Activity and Indications-4 50S inhibitors</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_69_fifty_s_agent_spectrum.html" style="--c:#10b981"><span class="num">69</span><span class="ctitle">50S Inhibitors: Coverage and Gaps</span></a>
+    <a class="card" href="micro_70_fastidious_pathogen_treatment.html" style="--c:#10b981"><span class="num">70</span><span class="ctitle">Treating Fastidious Pathogens</span></a>
+    <a class="card" href="micro_71_outpatient_cap_choices.html" style="--c:#10b981"><span class="num">71</span><span class="ctitle">Outpatient CAP: Weighing the Options</span></a>
+    <a class="card" href="micro_72_bug_to_agent.html" style="--c:#10b981"><span class="num">72</span><span class="ctitle">Which Agent Covers This Bug?</span></a>
+  </div>
+</section>
+
+<div class="sess-head" data-sess>Session 1</div>
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">⚗️</span>
+    <span class="section-title">Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_73_mechanisms_and_targets.html" style="--c:#8b5cf6"><span class="num">73</span><span class="ctitle">How Antiherpetic Drugs Work</span></a>
+    <a class="card" href="micro_74_prodrugs_and_routes.html" style="--c:#8b5cf6"><span class="num">74</span><span class="ctitle">Prodrugs, Routes, and Roles</span></a>
+    <a class="card" href="micro_75_virus_to_treatment.html" style="--c:#8b5cf6"><span class="num">75</span><span class="ctitle">Pick the Right Plan for the Virus</span></a>
+    <a class="card" href="micro_76_toxicities_and_interactions.html" style="--c:#8b5cf6"><span class="num">76</span><span class="ctitle">Toxicities and Interactions</span></a>
+  </div>
+</section>
+
+<div class="sess-head" data-sess>Session 2</div>
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🔬</span>
+    <span class="section-title">Antiretrovirals — Drugs to Treat and Prevent HIV Infection</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_77_class_mechanisms.html" style="--c:#06b6d4"><span class="num">77</span><span class="ctitle">Antiretroviral Classes: Mechanisms</span></a>
+    <a class="card" href="micro_78_named_drugs.html" style="--c:#06b6d4"><span class="num">78</span><span class="ctitle">Name That Antiretroviral</span></a>
+    <a class="card" href="micro_79_adverse_effects.html" style="--c:#06b6d4"><span class="num">79</span><span class="ctitle">Antiretroviral Toxicities</span></a>
+    <a class="card" href="micro_80_prophylaxis_strategies.html" style="--c:#06b6d4"><span class="num">80</span><span class="ctitle">Preventing HIV and Its Complications</span></a>
+  </div>
+</section>
+
+<div class="sess-head" data-sess>Session 3</div>
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🧪</span>
+    <span class="section-title">Antivirals 2 of 2 — Drugs to Treat Influenza and RSV Infection</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_81_know_your_antiviral.html" style="--c:#ec4899"><span class="num">81</span><span class="ctitle">Know Your Antiviral</span></a>
+    <a class="card" href="micro_82_toxicity_traceback.html" style="--c:#ec4899"><span class="num">82</span><span class="ctitle">Toxicity Traceback</span></a>
+    <a class="card" href="micro_83_place_in_therapy.html" style="--c:#ec4899"><span class="num">83</span><span class="ctitle">Who Gets What?</span></a>
+    <a class="card" href="micro_84_resistance_and_interactions.html" style="--c:#ec4899"><span class="num">84</span><span class="ctitle">Resistance and Interactions</span></a>
+  </div>
+</section>
+
+<div class="sess-head" data-sess>Session 1</div>
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">💊</span>
+    <span class="section-title">Antifungals — Drugs to Treat Fungal Infections</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_85_target_and_mechanism.html" style="--c:#84cc16"><span class="num">85</span><span class="ctitle">Antifungal Targets and Mechanisms</span></a>
+    <a class="card" href="micro_86_spectrum_bug_drug.html" style="--c:#84cc16"><span class="num">86</span><span class="ctitle">Spectrum of Activity: Bug Meets Drug</span></a>
+    <a class="card" href="micro_87_adverse_reactions.html" style="--c:#84cc16"><span class="num">87</span><span class="ctitle">Antifungal Adverse Drug Reactions</span></a>
+    <a class="card" href="micro_88_pk_and_interactions.html" style="--c:#84cc16"><span class="num">88</span><span class="ctitle">Pharmacokinetics and Drug Interactions</span></a>
+  </div>
+</section>
+
+<div class="sess-head" data-sess>Session 2</div>
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🩺</span>
     <span class="section-title">Agents Treating Helminthic and Protozoal Infections</span>
     <span class="section-badge">3 games</span>
   </div>
   <div class="cards">
-    <a class="card" href="micro_69_antiparasitic_mechanisms.html" style="--c:#8b5cf6"><span class="num">69</span><span class="ctitle">How Antiparasitics Kill</span></a>
-    <a class="card" href="micro_70_who_treats_whom.html" style="--c:#8b5cf6"><span class="num">70</span><span class="ctitle">Who Treats Whom</span></a>
-    <a class="card" href="micro_71_adverse_effects_counseling.html" style="--c:#8b5cf6"><span class="num">71</span><span class="ctitle">Adverse Effects and Counseling</span></a>
+    <a class="card" href="micro_89_antiparasitic_mechanisms.html" style="--c:#f97316"><span class="num">89</span><span class="ctitle">How Antiparasitics Kill</span></a>
+    <a class="card" href="micro_90_who_treats_whom.html" style="--c:#f97316"><span class="num">90</span><span class="ctitle">Who Treats Whom</span></a>
+    <a class="card" href="micro_91_adverse_effects_counseling.html" style="--c:#f97316"><span class="num">91</span><span class="ctitle">Adverse Effects and Counseling</span></a>
   </div>
 </section>
 
-</div>
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">⚡</span>
+    <span class="section-title">Principles of Antibacterial Drugs</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_92_mic_mbc_concepts.html" style="--c:#3b82f6"><span class="num">92</span><span class="ctitle">MIC, MBC, and Killing Power</span></a>
+    <a class="card" href="micro_93_pkpd_ratios.html" style="--c:#3b82f6"><span class="num">93</span><span class="ctitle">Three Ways to Beat the MIC</span></a>
+    <a class="card" href="micro_94_class_activity_pkpd.html" style="--c:#3b82f6"><span class="num">94</span><span class="ctitle">Class, Activity, and Parameter</span></a>
+    <a class="card" href="micro_95_empiric_to_definitive.html" style="--c:#3b82f6"><span class="num">95</span><span class="ctitle">From Best Guess to Best Choice</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🩸</span>
+    <span class="section-title">Cephalosporins</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_96_ceph_generations.html" style="--c:#f59e0b"><span class="num">96</span><span class="ctitle">Place the Cephalosporin</span></a>
+    <a class="card" href="micro_97_cell_wall_machinery.html" style="--c:#f59e0b"><span class="num">97</span><span class="ctitle">Cell-Wall Machinery</span></a>
+    <a class="card" href="micro_98_ceph_adverse_effects.html" style="--c:#f59e0b"><span class="num">98</span><span class="ctitle">Cephalosporin Hazards</span></a>
+    <a class="card" href="micro_99_generation_spectrum_trends.html" style="--c:#f59e0b"><span class="num">99</span><span class="ctitle">Five Generations, One Arrow</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🧬</span>
+    <span class="section-title">Carbapenems</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_100_beta_lactam_mechanism.html" style="--c:#10b981"><span class="num">100</span><span class="ctitle">How Carbapenems Kill Bacteria</span></a>
+    <a class="card" href="micro_101_spectrum_and_niche.html" style="--c:#10b981"><span class="num">101</span><span class="ctitle">Spectrum and Clinical Niche</span></a>
+    <a class="card" href="micro_102_imipenem_cilastatin_story.html" style="--c:#10b981"><span class="num">102</span><span class="ctitle">The Imipenem-Cilastatin Story</span></a>
+    <a class="card" href="micro_103_adverse_effects_interactions.html" style="--c:#10b981"><span class="num">103</span><span class="ctitle">Adverse Effects and Interactions</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">⚗️</span>
+    <span class="section-title">Vancomycin and Bacitracin</span>
+    <span class="section-badge">3 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_104_wall_assembly.html" style="--c:#8b5cf6"><span class="num">104</span><span class="ctitle">Building the Bacterial Wall</span></a>
+    <a class="card" href="micro_105_pick_the_drug.html" style="--c:#8b5cf6"><span class="num">105</span><span class="ctitle">Pick the Right Drug</span></a>
+    <a class="card" href="micro_106_vanc_toxicity_tracker.html" style="--c:#8b5cf6"><span class="num">106</span><span class="ctitle">Vancomycin Toxicity Tracker</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🔬</span>
+    <span class="section-title">Penicillins</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_107_penicillin_classes.html" style="--c:#06b6d4"><span class="num">107</span><span class="ctitle">Penicillin Subgroups</span></a>
+    <a class="card" href="micro_108_drug_pk_profiles.html" style="--c:#06b6d4"><span class="num">108</span><span class="ctitle">Drug-by-Drug Pharmacokinetics</span></a>
+    <a class="card" href="micro_109_adverse_reactions.html" style="--c:#06b6d4"><span class="num">109</span><span class="ctitle">Adverse Reactions to Penicillins</span></a>
+    <a class="card" href="micro_110_mechanism_and_resistance.html" style="--c:#06b6d4"><span class="num">110</span><span class="ctitle">Kill Mechanisms vs Resistance Moves</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🧪</span>
+    <span class="section-title">DNA Gyrase and Folic Acid Inhibitors — 2 of 2: Fluoroquinolones</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_111_fq_drug_lineup.html" style="--c:#ec4899"><span class="num">111</span><span class="ctitle">The Fluoroquinolone Lineup</span></a>
+    <a class="card" href="micro_112_gyrase_topo_mechanism.html" style="--c:#ec4899"><span class="num">112</span><span class="ctitle">Gyrase, Topo IV, and the FQ Kill Switch</span></a>
+    <a class="card" href="micro_113_fq_adverse_effects.html" style="--c:#ec4899"><span class="num">113</span><span class="ctitle">FQ Adverse Effects by System</span></a>
+    <a class="card" href="micro_114_fq_resistance_interactions.html" style="--c:#ec4899"><span class="num">114</span><span class="ctitle">Resistance and Drug Interactions</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">💊</span>
+    <span class="section-title">Protein Synthesis Inhibitors — 1 of 2: Mechanisms of Action</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_115_ribosome_targets.html" style="--c:#84cc16"><span class="num">115</span><span class="ctitle">Who Binds What on the Ribosome</span></a>
+    <a class="card" href="micro_116_drug_to_class.html" style="--c:#84cc16"><span class="num">116</span><span class="ctitle">Name That PSI Class</span></a>
+    <a class="card" href="micro_117_resistance_mechanisms.html" style="--c:#84cc16"><span class="num">117</span><span class="ctitle">How Bacteria Fight Back</span></a>
+    <a class="card" href="micro_118_psi_pharmacokinetics.html" style="--c:#84cc16"><span class="num">118</span><span class="ctitle">PSI Pharmacokinetics</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">🩺</span>
+    <span class="section-title">Protein Synthesis Inhibitors — 2 of 2: Adverse Drug Reactions</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_119_signature_toxicities.html" style="--c:#f97316"><span class="num">119</span><span class="ctitle">Signature Toxicities</span></a>
+    <a class="card" href="micro_120_drug_interactions.html" style="--c:#f97316"><span class="num">120</span><span class="ctitle">Dangerous Combinations</span></a>
+    <a class="card" href="micro_121_contraindications_populations.html" style="--c:#f97316"><span class="num">121</span><span class="ctitle">Who Should Not Get This Drug?</span></a>
+    <a class="card" href="micro_122_aminoglycoside_toxicity_profile.html" style="--c:#f97316"><span class="num">122</span><span class="ctitle">Anatomy of Aminoglycoside Toxicity</span></a>
+  </div>
+</section>
+
+<section class="section" data-section>
+  <div class="section-head">
+    <span class="section-icon">⚡</span>
+    <span class="section-title">DNA Gyrase Inhibitors and Folic Acid Synthesis Inhibitors — 1 of 2: Sulfonamides</span>
+    <span class="section-badge">4 games</span>
+  </div>
+  <div class="cards">
+    <a class="card" href="micro_123_drug_profiles.html" style="--c:#3b82f6"><span class="num">123</span><span class="ctitle">Sulfa Drugs and Their Folate-Blocking Partners</span></a>
+    <a class="card" href="micro_124_folate_pathway.html" style="--c:#3b82f6"><span class="num">124</span><span class="ctitle">The Bacterial Folate Pathway, Step by Step</span></a>
+    <a class="card" href="micro_125_adverse_reactions.html" style="--c:#3b82f6"><span class="num">125</span><span class="ctitle">Sulfonamide Adverse Reactions</span></a>
+    <a class="card" href="micro_126_therapy_and_resistance.html" style="--c:#3b82f6"><span class="num">126</span><span class="ctitle">Single Drugs, Combos, and Bacterial Defenses</span></a>
+  </div>
+</section>
+
 
 <div class="week" data-week>
   <div class="week-head">
-    <span class="week-label">Review & Synthesis</span>
-    <span class="week-count">1 lecture &middot; 9 games</span>
+    <span class="week-label">Classic Games</span>
+    <span class="week-sub">The original standalone games</span>
+    <span class="week-count">9 games</span>
   </div>
-
 <section class="section" data-section>
   <div class="section-head">
     <span class="section-icon">&#127918;</span>
@@ -398,10 +547,7 @@
     <a class="card" href="microbio_sim.html" style="--c:#64748b"><span class="num">&#9733;</span><span class="ctitle">Hospital Hero: Microbiology Mastery</span></a>
   </div>
 </section>
-
 </div>
-
-
 
 </main>
 
