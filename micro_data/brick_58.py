@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "strep_entero_lab_id",
+            "images": {"S. pneumoniae": "pic_img/mipic-293.jpg"},
             "title": "Streptococci and Enterococci: Lab ID and Disease",
             "subtitle": "Match each organism to its hemolysis, key lab result, and classic infection",
             "categories": ["Hemolysis and appearance", "Key lab result", "Classic infection"],
@@ -102,6 +103,7 @@ BRICK = {
         },
         {
             "slug": "pneumococcus_factors_vaccines",
+            "images": {"Polysaccharide capsule": "pic_img/mipic-249.jpg"},
             "title": "Pneumococcus: Virulence and Vaccines",
             "subtitle": "Match each S. pneumoniae factor or vaccine to what it is and why it matters",
             "categories": ["What it is or does", "Clinical relevance"],

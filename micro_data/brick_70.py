@@ -37,6 +37,7 @@ BRICK = {
         },
         {
             "slug": "bug_drug_coverage",
+            "images": {"Pseudomonas aeruginosa": "pic_img/mipic-353.jpg", "Rickettsia species": "pic_img/mipic-370.jpg"},
             "title": "Covers It vs Misses It",
             "subtitle": "For each organism group, match an agent that covers it and one that does not",
             "categories": ["An agent that covers it", "An agent that misses it"],

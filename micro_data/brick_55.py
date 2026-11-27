@@ -32,6 +32,7 @@ BRICK = {
         },
         {
             "slug": "opportunistic_flora_disease",
+            "images": {"Bacterial vaginosis": "pic_img/mipic-258.jpg"},
             "title": "When Normal Flora Cause Disease",
             "subtitle": "Match each condition to its organism, trigger, and key finding",
             "categories": ["Organism(s)", "Trigger or risk factor", "Key finding"],

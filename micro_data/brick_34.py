@@ -65,6 +65,7 @@ BRICK = {
         },
         {
             "slug": "virus_to_treatment",
+            "images": {"Epstein-Barr virus": "pic_img/mipic-156.jpg", "HSV-1 / HSV-2": "pic_img/mipic-151.jpg", "CMV in the immunocompromised": "pic_img/mipic-011.jpg"},
             "title": "Pick the Right Plan for the Virus",
             "subtitle": "Match each herpesvirus scenario to its treatment and key clinical detail",
             "categories": ["Treatment approach", "Key clinical detail"],

@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "atypicals_summary",
+            "images": {"Mycoplasma pneumoniae": "pic_img/mipic-359.jpg"},
             "title": "The Four Atypicals at a Glance",
             "subtitle": "Match each atypical bacterium to its structure, transmission, and lab ID",
             "categories": ["Structure and morphology", "Transmission", "Lab identification"],

@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "bloody_diarrhea_comparison",
+            "images": {"Campylobacter jejuni": "pic_img/mipic-333.jpg"},
             "title": "Bloody Diarrhea Bugs Side by Side",
             "subtitle": "Match each pathogen to its reservoir, dose or incubation, and signature complication",
             "categories": ["Reservoir", "Dose or incubation clue", "Signature complication"],

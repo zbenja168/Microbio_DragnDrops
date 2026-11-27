@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "organism_profiles",
+            "images": {"Neisseria meningitidis": "pic_img/mipic-299.jpg", "Streptococcus pneumoniae": "pic_img/mipic-293.jpg"},
             "title": "Meningitis Bugs: Organism Profiles",
             "subtitle": "Match each organism to its Gram stain, capsule status, and classic disease",
             "categories": ["Gram stain and shape", "Capsule", "Classic disease"],
@@ -32,6 +33,7 @@ BRICK = {
         },
         {
             "slug": "virulence_factors",
+            "images": {"Polysaccharide capsule": "pic_img/mipic-249.jpg"},
             "title": "Virulence Factors of Neisseria and Haemophilus",
             "subtitle": "Match each virulence factor to what it is and how it drives disease",
             "categories": ["What it is", "Role in disease"],
@@ -56,6 +58,7 @@ BRICK = {
         },
         {
             "slug": "clinical_syndromes",
+            "images": {"Acute epiglottitis": "pic_img/repic-303.jpg"},
             "title": "Clinical Syndromes and Key Findings",
             "subtitle": "Match each syndrome to its usual cause and its hallmark finding",
             "categories": ["Usual cause", "Hallmark finding"],

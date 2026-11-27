@@ -60,6 +60,7 @@ BRICK = {
         },
         {
             "slug": "collateral_damage",
+            "images": {"Clostridioides difficile": "pic_img/mipic-264.jpg", "Candida": "pic_img/mipic-067.jpg"},
             "title": "Collateral Damage of Antibiotic Use",
             "subtitle": "Match each drug class or organism to the harm and its stewardship lesson",
             "categories": ["Harm linked to antibiotic use", "Stewardship takeaway"],

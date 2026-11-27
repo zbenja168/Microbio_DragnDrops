@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "tick_disease_matchup",
+            "images": {"Lyme disease": "pic_img/msk-55-035.jpg"},
             "title": "Tick-Borne Disease Matchup",
             "subtitle": "Match each tick-borne condition to its cause, organism type, and hallmark clue",
             "categories": ["Cause", "Organism or trigger type", "Hallmark clue"],

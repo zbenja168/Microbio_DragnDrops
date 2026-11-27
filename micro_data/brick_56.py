@@ -80,6 +80,7 @@ BRICK = {
         },
         {
             "slug": "streptococcal_branches",
+            "images": {"S. pneumoniae": "pic_img/mipic-293.jpg"},
             "title": "Walking the Streptococcal Branches",
             "subtitle": "Match each catalase-negative coccus to its hemolysis and deciding result",
             "categories": ["Hemolysis on blood agar", "Deciding result", "Extra feature"],

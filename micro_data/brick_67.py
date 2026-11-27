@@ -96,6 +96,7 @@ BRICK = {
         },
         {
             "slug": "gram_negative_lab_clues",
+            "images": {"Pseudomonas aeruginosa": "pic_img/mipic-353.jpg"},
             "title": "Lab Clues: Pseudomonas and Look-Alikes",
             "subtitle": "Match each organism to its key lab result and how it compares with Pseudomonas",
             "categories": ["Key lab result", "Compared with Pseudomonas"],

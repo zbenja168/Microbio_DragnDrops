@@ -60,6 +60,7 @@ BRICK = {
         },
         {
             "slug": "adverse_reactions",
+            "images": {"Stevens-Johnson syndrome / TEN": "pic_img/mipic-358.jpg"},
             "title": "Sulfonamide Adverse Reactions",
             "subtitle": "Match each adverse reaction to its at-risk setting, cause, and prevention or response",
             "categories": ["At-Risk Setting", "Mechanism or Cause", "Prevention or Response"],

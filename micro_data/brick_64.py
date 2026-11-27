@@ -37,6 +37,7 @@ BRICK = {
         },
         {
             "slug": "genus_lab_profiles",
+            "images": {"Escherichia coli": "pic_img/mipic-313.jpg", "Klebsiella": "pic_img/mipic-321.jpg", "Proteus": "pic_img/mipic-324.jpg"},
             "title": "Enterobacteriaceae Lab Profiles",
             "subtitle": "Match each organism to its lactose, motility, and H2S results",
             "categories": ["Lactose on MacConkey", "Motility", "H2S on TSI"],

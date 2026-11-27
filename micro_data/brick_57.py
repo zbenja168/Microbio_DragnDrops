@@ -108,6 +108,7 @@ BRICK = {
         },
         {
             "slug": "aureus_defenses_resistance",
+            "images": {"Polysaccharide capsule": "pic_img/mipic-249.jpg"},
             "title": "Immune Evasion and Drug Resistance in S. aureus",
             "subtitle": "Match each factor to how it works and what it accomplishes",
             "categories": ["How it works", "What it accomplishes"],

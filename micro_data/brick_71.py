@@ -80,6 +80,7 @@ BRICK = {
         },
         {
             "slug": "coverage_table",
+            "images": {"Pseudomonas": "pic_img/mipic-353.jpg"},
             "title": "Pathogen-Specific Coverage Table",
             "subtitle": "Match each pathogen group to its example organisms, regimen, and coverage",
             "categories": ["Example organisms", "Antibiotic regimen", "Coverage"],

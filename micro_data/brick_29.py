@@ -32,6 +32,7 @@ BRICK = {
         },
         {
             "slug": "fastidious_pathogen_treatment",
+            "images": {"Lyme disease": "pic_img/msk-55-035.jpg"},
             "title": "Treating Tick-Borne and Fastidious Infections",
             "subtitle": "Match each disease to its causative organism and first-line treatment",
             "categories": ["Causative organism", "First-line treatment"],
