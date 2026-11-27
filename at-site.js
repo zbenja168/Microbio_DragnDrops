@@ -16,11 +16,6 @@ window.AT_SITE = {
    "label": "Games",
    "url": "https://zbenja168.github.io/Microbio_DragnDrops/",
    "current": true
-  },
-  {
-   "label": "Picture QBank",
-   "url": "https://zbenja168.github.io/micro-picqbank/",
-   "current": false
   }
  ],
  "home": "micro_index.html"
