@@ -58,7 +58,7 @@ BRICK = {
         },
         {
             "slug": "clinical_syndromes",
-            "images": {"Acute epiglottitis": "pic_img/repic-303.jpg"},
+            "images": {"Acute epiglottitis": "pic_img/repic-303.jpg", "Meningococcemia": "pic_img/fig-micro-55-08.jpg", "Acute otitis media": "pic_img/fig-micro-55-07.jpg"},
             "title": "Clinical Syndromes and Key Findings",
             "subtitle": "Match each syndrome to its usual cause and its hallmark finding",
             "categories": ["Usual cause", "Hallmark finding"],

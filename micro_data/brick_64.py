@@ -71,6 +71,7 @@ BRICK = {
         },
         {
             "slug": "lab_media_tests",
+            "images": {"MacConkey agar": "pic_img/fig-micro-56-16.jpg", "Eosin methylene blue (EMB) agar": "pic_img/fig-micro-56-17.jpg", "Triple sugar iron (TSI) agar": "pic_img/fig-micro-56-14.jpg"},
             "title": "Media and Tests for Enteric Rods",
             "subtitle": "Match each medium or test to what it shows and the E. coli result",
             "categories": ["What it shows", "E. coli result"],

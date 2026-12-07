@@ -97,6 +97,7 @@ BRICK = {
         },
         {
             "slug": "tough_bugs_coverage",
+            "images": {"Enterococcus species": "pic_img/fig-micro-11-04.jpg"},
             "title": "Tough Bugs and Coverage Gaps",
             "subtitle": "Match each hard-to-treat organism to its effective option and resistance fact",
             "categories": ["Effective option from this brick", "Resistance fact"],

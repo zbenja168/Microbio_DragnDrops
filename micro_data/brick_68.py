@@ -4,7 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "atypicals_summary",
-            "images": {"Mycoplasma pneumoniae": "pic_img/mipic-359.jpg"},
+            "images": {"Mycoplasma pneumoniae": "pic_img/mipic-359.jpg", "Legionella pneumophila": "pic_img/fig-micro-27-15.jpg"},
             "title": "The Four Atypicals at a Glance",
             "subtitle": "Match each atypical bacterium to its structure, transmission, and lab ID",
             "categories": ["Structure and morphology", "Transmission", "Lab identification"],
@@ -33,6 +33,7 @@ BRICK = {
         },
         {
             "slug": "atypical_syndromes",
+            "images": {"Mycoplasma pneumonia": "pic_img/fig-micro-27-02.jpg"},
             "title": "Atypical Syndromes Compared",
             "subtitle": "Match each illness to its typical host, clinical hallmark, and course",
             "categories": ["Typical host or setting", "Clinical hallmark", "Course or severity"],
@@ -66,6 +67,7 @@ BRICK = {
         },
         {
             "slug": "atypical_lab_tools",
+            "images": {"Buffered charcoal yeast extract agar": "pic_img/fig-micro-27-14.jpg"},
             "title": "Atypical Lab Toolkit",
             "subtitle": "Match each lab method to its organism and what it shows or requires",
             "categories": ["Organism", "What it shows or requires"],
@@ -98,6 +100,7 @@ BRICK = {
         },
         {
             "slug": "atypical_virulence",
+            "images": {"Coiling phagocytosis": "pic_img/fig-micro-27-13.jpg"},
             "title": "Life Cycles and Virulence Tricks",
             "subtitle": "Match each structure or process to its organism and role in disease",
             "categories": ["Organism", "Role in disease"],

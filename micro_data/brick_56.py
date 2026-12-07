@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "lab_agars",
+            "images": {"Sabouraud dextrose agar": "pic_img/fig-micro-56-08.jpg", "Thayer-Martin agar": "pic_img/fig-micro-56-09.jpg", "Mannitol salt agar": "pic_img/fig-micro-06-05.jpg", "MacConkey agar": "pic_img/fig-micro-56-16.jpg", "Eosin methylene blue agar": "pic_img/fig-micro-56-17.jpg"},
             "title": "Selective vs Differential Agars",
             "subtitle": "Match each agar to its type, key ingredients, and what a positive looks like",
             "categories": ["Agar type", "Key ingredients", "What it selects for or shows"],
@@ -80,7 +81,7 @@ BRICK = {
         },
         {
             "slug": "streptococcal_branches",
-            "images": {"S. pneumoniae": "pic_img/mipic-293.jpg"},
+            "images": {"S. pneumoniae": "pic_img/mipic-293.jpg", "Enterococcus": "pic_img/fig-micro-11-04.jpg"},
             "title": "Walking the Streptococcal Branches",
             "subtitle": "Match each catalase-negative coccus to its hemolysis and deciding result",
             "categories": ["Hemolysis on blood agar", "Deciding result", "Extra feature"],
@@ -119,6 +120,7 @@ BRICK = {
         },
         {
             "slug": "gram_positive_rods_filaments",
+            "images": {"Listeria": "pic_img/fig-micro-61-01.jpg", "Clostridium": "pic_img/fig-micro-mipic-306.jpg"},
             "title": "Gram-Positive Rods and Branching Filaments",
             "subtitle": "Match each organism to its shape, oxygen need, and distinguishing note",
             "categories": ["Morphology", "Oxygen requirement", "Distinguishing note"],

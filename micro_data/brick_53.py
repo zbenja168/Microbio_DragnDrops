@@ -4,7 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "bacterial_structures",
-            "images": {"Capsule": "pic_img/mipic-249.jpg"},
+            "images": {"Capsule": "pic_img/mipic-249.jpg", "Flagella": "pic_img/fig-micro-23-03.jpg"},
             "title": "Bacterial Structures and Their Jobs",
             "subtitle": "Match each structure to its makeup, function, and clinical note",
             "categories": ["Composition or form", "Main function", "Clinical or lab note"],
@@ -43,7 +43,7 @@ BRICK = {
         },
         {
             "slug": "staining_results",
-            "images": {"Encapsulated bacteria (capsule stain)": "pic_img/mipic-249.jpg"},
+            "images": {"Encapsulated bacteria (capsule stain)": "pic_img/mipic-249.jpg", "Gram-positive bacteria": "pic_img/fig-micro-53-05.jpg", "Gram-negative bacteria": "pic_img/fig-micro-53-07.jpg", "Acid-fast bacteria": "pic_img/fig-micro-53-03.jpg"},
             "title": "Reading the Stain",
             "subtitle": "Match each bacterial group to its envelope feature, stain behavior, and example",
             "categories": ["Key envelope feature", "Stain behavior", "Lecture example"],

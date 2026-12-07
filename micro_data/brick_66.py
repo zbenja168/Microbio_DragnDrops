@@ -33,6 +33,7 @@ BRICK = {
         },
         {
             "slug": "lab_id_tests",
+            "images": {"TSI agar": "pic_img/fig-micro-56-14.jpg", "MacConkey or EMB agar": "pic_img/fig-micro-56-16.jpg"},
             "title": "Lab Clues That Split the Trio",
             "subtitle": "Match each lab test or observation to what it shows and which organism it singles out",
             "categories": ["What it shows", "How it separates the organisms"],

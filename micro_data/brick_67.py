@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "pseudomonas_virulence",
+            "images": {"Pyoverdine": "pic_img/fig-micro-23-06.jpg", "Alginate capsule": "pic_img/fig-micro-23-18.jpg", "Single polar flagellum": "pic_img/fig-micro-23-03.jpg"},
             "title": "Pseudomonas Virulence Factors",
             "subtitle": "Match each P. aeruginosa factor to what it is and how it drives disease",
             "categories": ["What it is", "Role in disease"],
@@ -36,6 +37,7 @@ BRICK = {
         },
         {
             "slug": "pseudomonas_local_infections",
+            "images": {"Hot tub folliculitis": "pic_img/fig-micro-23-07.jpg", "Malignant otitis externa": "pic_img/fig-micro-23-08.jpg", "Keratitis": "pic_img/fig-micro-23-02.jpg"},
             "title": "Pseudomonas Skin, Ear and Eye Infections",
             "subtitle": "Match each infection to its typical exposure and classic finding",
             "categories": ["Typical exposure or host", "Classic finding"],
@@ -64,6 +66,7 @@ BRICK = {
         },
         {
             "slug": "pseudomonas_serious_infections",
+            "images": {"Burn wound infection": "pic_img/fig-micro-23-09.jpg", "Ecthyma gangrenosum": "pic_img/fig-micro-23-22.jpg"},
             "title": "Pseudomonas in the Vulnerable Host",
             "subtitle": "Match each serious infection to its at-risk patient and key point",
             "categories": ["At-risk patient", "Key point"],

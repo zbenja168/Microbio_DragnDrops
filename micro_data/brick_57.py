@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "staph_lab_tests",
+            "images": {"Mannitol salt agar": "pic_img/fig-micro-06-05.jpg"},
             "title": "Staph Bench Tests: What Each One Tells You",
             "subtitle": "Match each lab test to what it detects, the species it singles out, and what a positive looks like",
             "categories": ["What it detects", "Species it singles out", "What a positive looks like"],

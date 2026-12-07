@@ -4,7 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "tick_disease_matchup",
-            "images": {"Lyme disease": "pic_img/msk-55-035.jpg"},
+            "images": {"Lyme disease": "pic_img/msk-55-035.jpg", "Rocky Mountain spotted fever": "pic_img/fig-micro-69-08.jpg", "Ehrlichiosis": "pic_img/fig-micro-69-09.jpg"},
             "title": "Tick-Borne Disease Matchup",
             "subtitle": "Match each tick-borne condition to its cause, organism type, and hallmark clue",
             "categories": ["Cause", "Organism or trigger type", "Hallmark clue"],
@@ -33,6 +33,7 @@ BRICK = {
         },
         {
             "slug": "tick_vectors",
+            "images": {"Ixodes scapularis": "pic_img/fig-micro-69-01.jpg"},
             "title": "Know Your Ticks",
             "subtitle": "Match each tick to its common name, what it transmits, and a key fact",
             "categories": ["Common name", "Transmits", "Key fact"],

@@ -64,6 +64,7 @@ BRICK = {
         },
         {
             "slug": "adverse_reactions",
+            "images": {"Ampicillin or amoxicillin rash": "pic_img/fig-micro-10-05.jpg"},
             "title": "Adverse Reactions to Penicillins",
             "subtitle": "Match each reaction to its mechanism and clinical presentation",
             "categories": ["Mechanism", "Clinical Presentation"],

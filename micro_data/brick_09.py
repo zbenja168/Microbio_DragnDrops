@@ -65,6 +65,7 @@ BRICK = {
         },
         {
             "slug": "vanc_toxicity_tracker",
+            "images": {"Red man syndrome": "pic_img/fig-micro-09-03.jpg"},
             "title": "Vancomycin Toxicity Tracker",
             "subtitle": "Match each adverse effect to why it happens and its prevention or key fact",
             "categories": ["Why it happens", "Prevention or key fact"],

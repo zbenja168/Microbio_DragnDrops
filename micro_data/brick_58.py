@@ -71,6 +71,7 @@ BRICK = {
         },
         {
             "slug": "gas_tissue_and_toxin_disease",
+            "images": {"Scarlet fever": "pic_img/fig-micro-11-06.jpg"},
             "title": "Group A Strep: Tissue and Toxin Diseases",
             "subtitle": "Match each S. pyogenes disease to its depth or source and hallmark finding",
             "categories": ["Depth or source", "Hallmark finding"],

@@ -36,7 +36,7 @@ BRICK = {
         },
         {
             "slug": "spectrum_bug_drug",
-            "images": {"Cryptococcus neoformans": "pic_img/mipic-080.jpg"},
+            "images": {"Cryptococcus neoformans": "pic_img/mipic-080.jpg", "Dermatophyte nail bed infection": "pic_img/fig-micro-47-13.jpg", "Aspergillus infection": "pic_img/fig-micro-44-15.jpg"},
             "title": "Spectrum of Activity: Bug Meets Drug",
             "subtitle": "Match each fungal infection to its antifungal of choice and that drug's class",
             "categories": ["First-Line Antifungal", "Drug Class"],
